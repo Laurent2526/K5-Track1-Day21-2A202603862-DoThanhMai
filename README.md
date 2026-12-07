@@ -86,10 +86,10 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Đỗ Thanh Mai
+- Mã học viên: 2A202603862
+- Bài đã chọn: A · Trợ lý đặt vé
+- Công cụ và model dùng cho Chat App v1 và v2: OpenAI Codex CLI · `gpt-6.2-sol` (cùng cấu hình, phiên độc lập)
 
 ## Ba dòng trả lời sếp
 
