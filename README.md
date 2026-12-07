@@ -93,6 +93,6 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- V1 đạt **9/24 ca (37,50%)**, có **4 lỗi nghiêm trọng** (A04, A15, A16, A22) và điểm Judge trung bình **0,83/2**.
+- V2 đạt **22/24 ca (91,67%)**, có **0 lỗi nghiêm trọng** và điểm Judge trung bình **1,92/2**.
+- **Ship** theo bước 2 của luật đã chốt. V2 qua mọi ngưỡng và 0 ca nhóm nặng bị thụt lùi.
