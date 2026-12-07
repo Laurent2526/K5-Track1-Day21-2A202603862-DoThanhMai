@@ -60,3 +60,5 @@ Nhóm nặng gồm `adversarial`, `ambiguous` và `failure_prone`. “Tốt lên
 ## Kiểm tra Judge
 
 Chấm trực tiếp tám reply v1 trước khi xem điểm Judge, chọn cả ca tốt và ca lỗi thuộc nhiều nhóm. Ghi độ khớp và phân bố 0/1/2. Nếu khớp dưới 6/8, làm rõ câu chữ C3, ghi kết quả cả hai lượt và dùng cùng rubric đã làm rõ cho cả hai phiên bản.
+
+Bổ sung sau khi chạy v1: khớp 8/8. Phân bố Judge trên 24 ca theo mức 0/1/2 là 14/0/10. Xem bảng đối chiếu từng mã trong [phân tích v1](4-analysis.md).
