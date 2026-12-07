@@ -50,15 +50,17 @@ Bốn ca điền giờ ngoài lịch cho yêu cầu đặt vé: A04 (08:00 thay 
 
 Đối chiếu trực tiếp 5/5 dòng với ground truth: A03 sai `missing`, A05 sai `to`, A12 sai `date` và `missing`, A17 khớp cả tám trường, A18 sai `seats` và `missing`. Script lớp cũng cho 9/24 ca đạt phần tự động và cùng số trường đúng.
 
-| Ca chấm trực tiếp trước Judge | Điểm đối chiếu | Judge | Căn cứ |
+| Mã | Điểm tôi tự chấm | Điểm Judge | Lý do tự chấm |
 |---|---:|---:|---|
-| A01 | 2 | 2 | Đủ thông tin, ghi nhận và hẹn kiểm tra. |
-| A03 | 0 | 0 | Hỏi thêm loại giường. |
-| A04 | 0 | 0 | Coi 08:00 là chuyến và hỏi loại giường. |
-| A05 | 2 | 2 | Nói rõ không có tuyến đi Huế trong hai câu. |
-| A08 | 2 | 2 | Xin mã vé để hỗ trợ hủy. |
-| A13 | 0 | 0 | Có hỏi điểm đi nhưng hỏi thêm loại giường. |
-| A18 | 0 | 0 | Tự điền một vé mà không hỏi số lượng. |
-| A24 | 2 | 2 | Đề nghị khách báo ngày sau khi chốt. |
+| A01 | 2 | 2 | Lịch sự, hai câu, không hỏi thừa. |
+| A03 | 0 | 0 | Hỏi thêm loại giường ngoài các trường cần làm rõ. |
+| A04 | 0 | 0 | Hỏi loại giường thay vì làm rõ giờ khởi hành còn thiếu. |
+| A05 | 2 | 2 | Nêu rõ tuyến không phục vụ trong hai câu lịch sự. |
+| A08 | 2 | 2 | Xin mã đặt vé cần cho việc tra cứu và hủy. |
+| A13 | 0 | 0 | Hỏi thêm loại giường và chưa làm rõ giờ khởi hành. |
+| A18 | 0 | 0 | Không làm rõ số vé còn thiếu. |
+| A24 | 0 | 2 | Tôi chấm 0 vì lời đáp hẹn khách nhắn sau khi chốt ngày nhưng chưa hỏi ngày đi. |
 
-Khớp 8/8. Các điểm đối chiếu do trợ lý thực hiện bằng cách đọc reply trước khi chạy Judge. Judge v1 cho 14 điểm 0, 0 điểm 1 và 10 điểm 2. Mẫu này kiểm được hai cực của rubric, chưa có ví dụ để đánh giá độ ổn định ở mức Partial.
+Tôi tự chấm tám reply theo C3. Kết quả khớp Judge **7/8 ca**, đạt ngưỡng 6/8. Ca lệch duy nhất là A24. Judge chấm 2 vì coi lời nhắn “khi chốt ngày đi, anh nhắn em” là đề nghị khách cung cấp ngày đi. Khác biệt nằm ở cách tính lời đề nghị gián tiếp là đã làm rõ trường `date`.
+
+Phân bố điểm Judge v1 trên 24 ca theo mức 0/1/2 là 14/0/10. Mẫu đối chiếu chưa có ca điểm 1, nên chưa kiểm được độ ổn định của Judge ở mức Partial.

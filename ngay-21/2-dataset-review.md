@@ -12,4 +12,14 @@ Các nhãn khác của bản nháp khớp với cách đọc đặc tả. A13 ch
 
 ## Soát chéo 5 ca
 
-Phiên AI độc lập nhận đặc tả và input của A02, A12, A13, A17, A20, rồi gán lại tám trường mà không thấy nhãn gốc. Kết quả khớp 5/5 ca. Soát chéo với bạn cùng bàn còn chờ thực hiện.
+Đối chiếu phiếu soát chéo của bạn cùng lớp với dataset. Cả tám trường đều khớp ở **5/5 ca**, không có ca lệch.
+
+| Ca | Kết quả | Ghi chú từ phiếu soát |
+|---|---|---|
+| A02 | Khớp | “Tối mai” là 08/12 và “10h đêm” là 22:00, đúng chiều Hà Nội → Sa Pa. |
+| A12 | Khớp | “Thứ Hai này” còn mơ hồ nên để trống ngày. Giờ 22:00 hợp lệ theo chiều Sa Pa → Hà Nội. |
+| A13 | Khớp | Chưa biết điểm đi nên chưa xác thực được giờ 13:00 theo chiều xe. |
+| A17 | Khớp | Phiếu ghi giờ khởi hành 22:00 và loại giường `duoi`. |
+| A20 | Khớp | Hai địa danh hợp lệ nhưng chiều Đà Nẵng → Sa Pa ngoài phạm vi. |
+
+Trước đó, một phiên AI độc lập cũng đã gán lại tám trường và khớp 5/5 ca.
